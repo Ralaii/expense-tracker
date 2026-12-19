@@ -1,8 +1,6 @@
 # Project: Expense Tracker
 # Installment 6: Every Job a Function
 # Author: Jeus Leroy L. Armentano
-# Description: Same tracker as Installment 5, but every job lives in its own
-#              function and each expense is stored as a record in a list.
 programmerName = "Jeus Leroy L. Armentano"
 
 
